@@ -29,6 +29,11 @@ const nextConfig = {
     root: __dirname,
   },
   images: {
+    // Vercel image optimization is over quota and returns HTTP 402
+    // (OPTIMIZED_IMAGE_REQUEST_PAYMENT_REQUIRED), which is why cards render
+    // blank. Serve the files in /public as-is. Photos are resized on disk
+    // so the browser does not download the old multi-megabyte originals.
+    unoptimized: true,
     formats: ['image/avif', 'image/webp'],
     remotePatterns: [
       {

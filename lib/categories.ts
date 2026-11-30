@@ -29,7 +29,7 @@ export const categories: Category[] = [
     displayName: 'Home Decor',
     description:
       'Personalised name signs, photo gifts, miniatures and shelf pieces — studio-photographed and printed to order.',
-    image: '/images/3dps/categories/home-decor.png',
+    image: '/images/3dps/categories/home-decor.jpg',
     route: '/products?category=home-decor',
   },
   {
@@ -38,7 +38,7 @@ export const categories: Category[] = [
     displayName: 'Pooja & Decor',
     description:
       'Devotional pieces, beautifully printed — idols, temples, and incense holders crafted to order for your sacred space.',
-    image: '/images/3dps/categories/pooja-decor.png',
+    image: '/images/3dps/categories/pooja-decor.jpg',
     route: '/products?category=pooja-decor',
   },
   {
@@ -47,7 +47,7 @@ export const categories: Category[] = [
     displayName: 'Keyrings & Bag Tags',
     description:
       'Personalised, multi-colour and built to last — name keyrings, bag tags, and fun collectible charms.',
-    image: '/images/3dps/categories/keyrings.png',
+    image: '/images/3dps/categories/keyrings.jpg',
     route: '/products?category=keyrings',
   },
   {
@@ -56,7 +56,7 @@ export const categories: Category[] = [
     displayName: 'Gaming',
     description:
       'Collectible 3D-printed pieces for fans and gamers — crisp detail and vibrant colour, made to order.',
-    image: '/images/3dps/categories/gaming.png',
+    image: '/images/3dps/categories/gaming.jpg',
     route: '/products?category=gaming',
   },
   {
@@ -74,7 +74,7 @@ export const categories: Category[] = [
     displayName: 'Desk & Workspace',
     description:
       'Stylish desk organisers, phone stands, and tissue holders that keep your workspace neat and looking great.',
-    image: '/images/3dps/categories/workspace.png',
+    image: '/images/3dps/categories/workspace.jpg',
     route: '/products?category=organizers',
   },
   {
@@ -103,7 +103,7 @@ export const categories: Category[] = [
     displayName: 'Customise Now',
     description:
       "Upload your design and we'll print it for you. Personalised gifts, signs, keychains, and more.",
-    image: '/images/3dps/categories/customized.png',
+    image: '/images/3dps/categories/customized.jpg',
     route: '/customize',
     isCta: true,
   },

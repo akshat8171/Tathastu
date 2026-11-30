@@ -208,9 +208,9 @@
       "/images/products/lamps/Lamp4/2025-06-19_17e91217ec664.webp",
       "/images/products/lamps/Lamp4/2025-06-19_1f854ddc599c88.webp",
       "/images/products/lamps/Lamp4/2025-06-19_5e9df64ab4803.webp",
-      "/images/products/lamps/Lamp4/dfd.png",
-      "/images/products/lamps/Lamp4/IMG_8965.png",
-      "/images/products/lamps/Lamp4/IMG_8987.png"
+      "/images/products/lamps/Lamp4/dfd.jpg",
+      "/images/products/lamps/Lamp4/IMG_8965.jpg",
+      "/images/products/lamps/Lamp4/IMG_8987.jpg"
     ],
     "category": "lamps",
     "rating": 4.6,
@@ -600,8 +600,8 @@
     "price": 2199,
     "originalPrice": 2599,
     "images": [
-      "/images/products/organizers/organizer2/d6452f90-c897-11ef-b2c7-2dc1a7392ad7.png",
-      "/images/products/organizers/organizer2/d64d9400-c897-11ef-b2c7-2dc1a7392ad7.png",
+      "/images/products/organizers/organizer2/d6452f90-c897-11ef-b2c7-2dc1a7392ad7.jpg",
+      "/images/products/organizers/organizer2/d64d9400-c897-11ef-b2c7-2dc1a7392ad7.jpg",
       "/images/products/organizers/organizer2/d657cd30-c897-11ef-b2c7-2dc1a7392ad7.jpg",
       "/images/products/organizers/organizer2/d65a6540-c897-11ef-b2c7-2dc1a7392ad7.jpg"
     ],
@@ -864,7 +864,7 @@
     "originalPrice": 999,
     "images": [
       "/images/products/organizers/organizer2/d657cd30-c897-11ef-b2c7-2dc1a7392ad7.jpg",
-      "/images/products/organizers/organizer2/d6452f90-c897-11ef-b2c7-2dc1a7392ad7.png"
+      "/images/products/organizers/organizer2/d6452f90-c897-11ef-b2c7-2dc1a7392ad7.jpg"
     ],
     "category": "organizers",
     "rating": 4.3,
@@ -1582,7 +1582,7 @@
     "price": 899,
     "originalPrice": 1199,
     "images": [
-      "/images/3dps/products/key-07.png"
+      "/images/3dps/products/key-07.jpg"
     ],
     "category": "pooja-decor",
     "rating": 4.9,
@@ -1708,7 +1708,7 @@
     "price": 299,
     "originalPrice": 449,
     "images": [
-      "/images/3dps/products/key-11.png"
+      "/images/3dps/products/key-11.jpg"
     ],
     "category": "pooja-decor",
     "rating": 4.7,
@@ -1771,7 +1771,7 @@
     "price": 999,
     "originalPrice": 1399,
     "images": [
-      "/images/3dps/products/key-12.png"
+      "/images/3dps/products/key-12.jpg"
     ],
     "category": "pooja-decor",
     "rating": 4.8,
@@ -1834,7 +1834,7 @@
     "price": 1199,
     "originalPrice": 1599,
     "images": [
-      "/images/3dps/products/pooja-01.png"
+      "/images/3dps/products/pooja-01.jpg"
     ],
     "category": "pooja-decor",
     "rating": 4.9,
@@ -1897,7 +1897,7 @@
     "price": 1099,
     "originalPrice": 1499,
     "images": [
-      "/images/3dps/products/pooja-02.png"
+      "/images/3dps/products/pooja-02.jpg"
     ],
     "category": "pooja-decor",
     "rating": 4.8,
@@ -2086,7 +2086,7 @@
     "price": 499,
     "originalPrice": 699,
     "images": [
-      "/images/3dps/products/key-06.png"
+      "/images/3dps/products/key-06.jpg"
     ],
     "category": "pooja-decor",
     "rating": 4.6,
@@ -2149,7 +2149,7 @@
     "price": 149,
     "originalPrice": 249,
     "images": [
-      "/images/3dps/products/key-01.png"
+      "/images/3dps/products/key-01.jpg"
     ],
     "category": "keyrings",
     "rating": 4.7,
@@ -2359,7 +2359,7 @@
     "price": 179,
     "originalPrice": 279,
     "images": [
-      "/images/3dps/products/key-04.png"
+      "/images/3dps/products/key-04.jpg"
     ],
     "category": "keyrings",
     "rating": 4.8,
@@ -2499,7 +2499,7 @@
     "price": 149,
     "originalPrice": 229,
     "images": [
-      "/images/3dps/products/key-09.png"
+      "/images/3dps/products/key-09.jpg"
     ],
     "category": "keyrings",
     "rating": 4.8,
@@ -2569,7 +2569,7 @@
     "price": 199,
     "originalPrice": 299,
     "images": [
-      "/images/3dps/products/key-10.png"
+      "/images/3dps/products/key-10.jpg"
     ],
     "category": "keyrings",
     "rating": 4.9,
@@ -2709,7 +2709,7 @@
     "price": 129,
     "originalPrice": 199,
     "images": [
-      "/images/3dps/products/pooja-07.png"
+      "/images/3dps/products/pooja-07.jpg"
     ],
     "category": "keyrings",
     "rating": 4.5,
@@ -2779,7 +2779,7 @@
     "price": 149,
     "originalPrice": 229,
     "images": [
-      "/images/3dps/products/pooja-08.png"
+      "/images/3dps/products/pooja-08.jpg"
     ],
     "category": "keyrings",
     "rating": 4.6,
@@ -3129,7 +3129,7 @@
     "price": 179,
     "originalPrice": 279,
     "images": [
-      "/images/3dps/products/game-01.png"
+      "/images/3dps/products/game-01.jpg"
     ],
     "category": "gaming",
     "rating": 4.7,
@@ -3192,7 +3192,7 @@
     "price": 149,
     "originalPrice": 229,
     "images": [
-      "/images/3dps/products/game-04.png"
+      "/images/3dps/products/game-04.jpg"
     ],
     "category": "gaming",
     "rating": 4.5,
@@ -3255,7 +3255,7 @@
     "price": 199,
     "originalPrice": 299,
     "images": [
-      "/images/3dps/products/pooja-05.png"
+      "/images/3dps/products/pooja-05.jpg"
     ],
     "category": "gaming",
     "rating": 4.8,
@@ -4497,7 +4497,7 @@
       "/images/products/home-decor/home-decor-alphabet-name/02-studio.png",
       "/images/products/home-decor/home-decor-alphabet-name/03-lifestyle.png",
       "/images/products/home-decor/home-decor-alphabet-name/04-macro.png",
-      "/images/products/home-decor/home-decor-alphabet-name/05-dimensions.png",
+      "/images/products/home-decor/home-decor-alphabet-name/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-alphabet-name/06-inuse.png",
       "/images/products/home-decor/home-decor-alphabet-name/07-box.png",
       "/images/products/home-decor/home-decor-alphabet-name/08-inhand.png"
@@ -4583,7 +4583,7 @@
       "/images/products/organizers/organizers-desk-pen-holder/02-studio.png",
       "/images/products/organizers/organizers-desk-pen-holder/03-lifestyle.png",
       "/images/products/organizers/organizers-desk-pen-holder/04-macro.png",
-      "/images/products/organizers/organizers-desk-pen-holder/05-dimensions.png",
+      "/images/products/organizers/organizers-desk-pen-holder/05-dimensions.jpg",
       "/images/products/organizers/organizers-desk-pen-holder/06-inuse.png",
       "/images/products/organizers/organizers-desk-pen-holder/07-box.png",
       "/images/products/organizers/organizers-desk-pen-holder/08-inhand.png"
@@ -4669,7 +4669,7 @@
       "/images/products/organizers/organizers-giant-name-pencil/02-studio.png",
       "/images/products/organizers/organizers-giant-name-pencil/03-lifestyle.png",
       "/images/products/organizers/organizers-giant-name-pencil/04-macro.png",
-      "/images/products/organizers/organizers-giant-name-pencil/05-dimensions.png",
+      "/images/products/organizers/organizers-giant-name-pencil/05-dimensions.jpg",
       "/images/products/organizers/organizers-giant-name-pencil/06-inuse.png",
       "/images/products/organizers/organizers-giant-name-pencil/07-box.png",
       "/images/products/organizers/organizers-giant-name-pencil/08-inhand.png"
@@ -4755,7 +4755,7 @@
       "/images/products/organizers/organizers-name-pen-stand/02-studio.png",
       "/images/products/organizers/organizers-name-pen-stand/03-lifestyle.png",
       "/images/products/organizers/organizers-name-pen-stand/04-macro.png",
-      "/images/products/organizers/organizers-name-pen-stand/05-dimensions.png",
+      "/images/products/organizers/organizers-name-pen-stand/05-dimensions.jpg",
       "/images/products/organizers/organizers-name-pen-stand/06-inuse.png",
       "/images/products/organizers/organizers-name-pen-stand/07-box.png",
       "/images/products/organizers/organizers-name-pen-stand/08-inhand.png"
@@ -4841,7 +4841,7 @@
       "/images/products/organizers/organizers-pencil-shape-stand/02-studio.png",
       "/images/products/organizers/organizers-pencil-shape-stand/03-lifestyle.png",
       "/images/products/organizers/organizers-pencil-shape-stand/04-macro.png",
-      "/images/products/organizers/organizers-pencil-shape-stand/05-dimensions.png",
+      "/images/products/organizers/organizers-pencil-shape-stand/05-dimensions.jpg",
       "/images/products/organizers/organizers-pencil-shape-stand/06-inuse.png",
       "/images/products/organizers/organizers-pencil-shape-stand/07-box.png",
       "/images/products/organizers/organizers-pencil-shape-stand/08-inhand.png"
@@ -4927,7 +4927,7 @@
       "/images/products/home-decor/home-decor-sliding-photo-book/02-studio.png",
       "/images/products/home-decor/home-decor-sliding-photo-book/03-lifestyle.png",
       "/images/products/home-decor/home-decor-sliding-photo-book/04-macro.png",
-      "/images/products/home-decor/home-decor-sliding-photo-book/05-dimensions.png",
+      "/images/products/home-decor/home-decor-sliding-photo-book/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-sliding-photo-book/06-inuse.png",
       "/images/products/home-decor/home-decor-sliding-photo-book/07-box.png",
       "/images/products/home-decor/home-decor-sliding-photo-book/08-inhand.png"
@@ -5013,7 +5013,7 @@
       "/images/products/pooja-decor/pooja-decor-kanhaji/02-studio.png",
       "/images/products/pooja-decor/pooja-decor-kanhaji/03-lifestyle.png",
       "/images/products/pooja-decor/pooja-decor-kanhaji/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-kanhaji/05-dimensions.png",
+      "/images/products/pooja-decor/pooja-decor-kanhaji/05-dimensions.jpg",
       "/images/products/pooja-decor/pooja-decor-kanhaji/06-inuse.png",
       "/images/products/pooja-decor/pooja-decor-kanhaji/07-box.png",
       "/images/products/pooja-decor/pooja-decor-kanhaji/08-inhand.png"
@@ -5095,7 +5095,7 @@
       "/images/products/home-decor/home-decor-instax-magnet/02-studio.png",
       "/images/products/home-decor/home-decor-instax-magnet/03-lifestyle.png",
       "/images/products/home-decor/home-decor-instax-magnet/04-macro.png",
-      "/images/products/home-decor/home-decor-instax-magnet/05-dimensions.png",
+      "/images/products/home-decor/home-decor-instax-magnet/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-instax-magnet/06-inuse.png",
       "/images/products/home-decor/home-decor-instax-magnet/07-box.png",
       "/images/products/home-decor/home-decor-instax-magnet/08-inhand.png"
@@ -5177,7 +5177,7 @@
       "/images/products/home-decor/home-decor-couple-initials/02-studio.png",
       "/images/products/home-decor/home-decor-couple-initials/03-lifestyle.png",
       "/images/products/home-decor/home-decor-couple-initials/04-macro.png",
-      "/images/products/home-decor/home-decor-couple-initials/05-dimensions.png",
+      "/images/products/home-decor/home-decor-couple-initials/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-couple-initials/06-inuse.png",
       "/images/products/home-decor/home-decor-couple-initials/07-box.png",
       "/images/products/home-decor/home-decor-couple-initials/08-inhand.png"
@@ -5263,7 +5263,7 @@
       "/images/products/home-decor/home-decor-photo-rotator/02-studio.png",
       "/images/products/home-decor/home-decor-photo-rotator/03-lifestyle.png",
       "/images/products/home-decor/home-decor-photo-rotator/04-macro.png",
-      "/images/products/home-decor/home-decor-photo-rotator/05-dimensions.png",
+      "/images/products/home-decor/home-decor-photo-rotator/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-photo-rotator/06-inuse.png",
       "/images/products/home-decor/home-decor-photo-rotator/07-box.png",
       "/images/products/home-decor/home-decor-photo-rotator/08-inhand.png"
@@ -5345,7 +5345,7 @@
       "/images/products/home-decor/home-decor-butterfly-name/02-studio.png",
       "/images/products/home-decor/home-decor-butterfly-name/03-lifestyle.png",
       "/images/products/home-decor/home-decor-butterfly-name/04-macro.png",
-      "/images/products/home-decor/home-decor-butterfly-name/05-dimensions.png",
+      "/images/products/home-decor/home-decor-butterfly-name/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-butterfly-name/06-inuse.png",
       "/images/products/home-decor/home-decor-butterfly-name/07-box.png",
       "/images/products/home-decor/home-decor-butterfly-name/08-inhand.png"
@@ -5432,7 +5432,7 @@
       "/images/products/home-decor/home-decor-couple-name/02-studio.png",
       "/images/products/home-decor/home-decor-couple-name/03-lifestyle.png",
       "/images/products/home-decor/home-decor-couple-name/04-macro.png",
-      "/images/products/home-decor/home-decor-couple-name/05-dimensions.png",
+      "/images/products/home-decor/home-decor-couple-name/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-couple-name/06-inuse.png",
       "/images/products/home-decor/home-decor-couple-name/07-box.png",
       "/images/products/home-decor/home-decor-couple-name/08-inhand.png"
@@ -5519,7 +5519,7 @@
       "/images/products/organizers/organizers-wall-key-holder/02-studio.png",
       "/images/products/organizers/organizers-wall-key-holder/03-lifestyle.png",
       "/images/products/organizers/organizers-wall-key-holder/04-macro.png",
-      "/images/products/organizers/organizers-wall-key-holder/05-dimensions.png",
+      "/images/products/organizers/organizers-wall-key-holder/05-dimensions.jpg",
       "/images/products/organizers/organizers-wall-key-holder/06-inuse.png",
       "/images/products/organizers/organizers-wall-key-holder/07-box.png",
       "/images/products/organizers/organizers-wall-key-holder/08-inhand.png"
@@ -5606,7 +5606,7 @@
       "/images/products/organizers/organizers-seashell-jewelry-dish/02-studio.png",
       "/images/products/organizers/organizers-seashell-jewelry-dish/03-lifestyle.png",
       "/images/products/organizers/organizers-seashell-jewelry-dish/04-macro.png",
-      "/images/products/organizers/organizers-seashell-jewelry-dish/05-dimensions.png",
+      "/images/products/organizers/organizers-seashell-jewelry-dish/05-dimensions.jpg",
       "/images/products/organizers/organizers-seashell-jewelry-dish/06-inuse.png",
       "/images/products/organizers/organizers-seashell-jewelry-dish/07-box.png",
       "/images/products/organizers/organizers-seashell-jewelry-dish/08-inhand.png"
@@ -5688,7 +5688,7 @@
       "/images/products/home-decor/home-decor-mermaid-vase/02-studio.png",
       "/images/products/home-decor/home-decor-mermaid-vase/03-lifestyle.png",
       "/images/products/home-decor/home-decor-mermaid-vase/04-macro.png",
-      "/images/products/home-decor/home-decor-mermaid-vase/05-dimensions.png",
+      "/images/products/home-decor/home-decor-mermaid-vase/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-mermaid-vase/06-inuse.png",
       "/images/products/home-decor/home-decor-mermaid-vase/07-box.png",
       "/images/products/home-decor/home-decor-mermaid-vase/08-inhand.png"
@@ -5770,7 +5770,7 @@
       "/images/products/home-decor/home-decor-kids-door-nameplate/02-studio.png",
       "/images/products/home-decor/home-decor-kids-door-nameplate/03-lifestyle.png",
       "/images/products/home-decor/home-decor-kids-door-nameplate/04-macro.png",
-      "/images/products/home-decor/home-decor-kids-door-nameplate/05-dimensions.png",
+      "/images/products/home-decor/home-decor-kids-door-nameplate/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-kids-door-nameplate/06-inuse.png",
       "/images/products/home-decor/home-decor-kids-door-nameplate/07-box.png",
       "/images/products/home-decor/home-decor-kids-door-nameplate/08-inhand.png"
@@ -5856,7 +5856,7 @@
       "/images/products/organizers/organizers-bow-jewelry-basket/02-studio.png",
       "/images/products/organizers/organizers-bow-jewelry-basket/03-lifestyle.png",
       "/images/products/organizers/organizers-bow-jewelry-basket/04-macro.png",
-      "/images/products/organizers/organizers-bow-jewelry-basket/05-dimensions.png",
+      "/images/products/organizers/organizers-bow-jewelry-basket/05-dimensions.jpg",
       "/images/products/organizers/organizers-bow-jewelry-basket/06-inuse.png",
       "/images/products/organizers/organizers-bow-jewelry-basket/07-box.png",
       "/images/products/organizers/organizers-bow-jewelry-basket/08-inhand.png"
@@ -5938,7 +5938,7 @@
       "/images/products/organizers/organizers-name-perfume-tray/02-studio.png",
       "/images/products/organizers/organizers-name-perfume-tray/03-lifestyle.png",
       "/images/products/organizers/organizers-name-perfume-tray/04-macro.png",
-      "/images/products/organizers/organizers-name-perfume-tray/05-dimensions.png",
+      "/images/products/organizers/organizers-name-perfume-tray/05-dimensions.jpg",
       "/images/products/organizers/organizers-name-perfume-tray/06-inuse.png",
       "/images/products/organizers/organizers-name-perfume-tray/07-box.png",
       "/images/products/organizers/organizers-name-perfume-tray/08-inhand.png"
@@ -6024,7 +6024,7 @@
       "/images/products/home-decor/home-decor-couple-miniature/02-studio.png",
       "/images/products/home-decor/home-decor-couple-miniature/03-lifestyle.png",
       "/images/products/home-decor/home-decor-couple-miniature/04-macro.png",
-      "/images/products/home-decor/home-decor-couple-miniature/05-dimensions.png",
+      "/images/products/home-decor/home-decor-couple-miniature/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-couple-miniature/06-inuse.png",
       "/images/products/home-decor/home-decor-couple-miniature/07-box.png",
       "/images/products/home-decor/home-decor-couple-miniature/08-inhand.png"
@@ -6193,7 +6193,7 @@
       "/images/products/home-decor/home-decor-child-car/02-studio.png",
       "/images/products/home-decor/home-decor-child-car/03-lifestyle.png",
       "/images/products/home-decor/home-decor-child-car/04-macro.png",
-      "/images/products/home-decor/home-decor-child-car/05-dimensions.png",
+      "/images/products/home-decor/home-decor-child-car/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-child-car/06-inuse.png",
       "/images/products/home-decor/home-decor-child-car/07-box.png",
       "/images/products/home-decor/home-decor-child-car/08-inhand.png"
@@ -6280,7 +6280,7 @@
       "/images/products/home-decor/home-decor-first-year-board/02-studio.png",
       "/images/products/home-decor/home-decor-first-year-board/03-lifestyle.png",
       "/images/products/home-decor/home-decor-first-year-board/04-macro.png",
-      "/images/products/home-decor/home-decor-first-year-board/05-dimensions.png",
+      "/images/products/home-decor/home-decor-first-year-board/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-first-year-board/06-inuse.png",
       "/images/products/home-decor/home-decor-first-year-board/07-box.png",
       "/images/products/home-decor/home-decor-first-year-board/08-inhand.png"
@@ -6366,7 +6366,7 @@
       "/images/products/home-decor/home-decor-sitar-plaque/02-studio.png",
       "/images/products/home-decor/home-decor-sitar-plaque/03-lifestyle.png",
       "/images/products/home-decor/home-decor-sitar-plaque/04-macro.png",
-      "/images/products/home-decor/home-decor-sitar-plaque/05-dimensions.png",
+      "/images/products/home-decor/home-decor-sitar-plaque/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-sitar-plaque/06-inuse.png",
       "/images/products/home-decor/home-decor-sitar-plaque/07-box.png",
       "/images/products/home-decor/home-decor-sitar-plaque/08-inhand.png"
@@ -6453,7 +6453,7 @@
       "/images/products/pooja-decor/pooja-decor-aham-brahmasmi/02-studio.png",
       "/images/products/pooja-decor/pooja-decor-aham-brahmasmi/03-lifestyle.png",
       "/images/products/pooja-decor/pooja-decor-aham-brahmasmi/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-aham-brahmasmi/05-dimensions.png",
+      "/images/products/pooja-decor/pooja-decor-aham-brahmasmi/05-dimensions.jpg",
       "/images/products/pooja-decor/pooja-decor-aham-brahmasmi/06-inuse.png",
       "/images/products/pooja-decor/pooja-decor-aham-brahmasmi/07-box.png",
       "/images/products/pooja-decor/pooja-decor-aham-brahmasmi/08-inhand.png"
@@ -6535,7 +6535,7 @@
       "/images/products/home-decor/home-decor-umbrella-lady/02-studio.png",
       "/images/products/home-decor/home-decor-umbrella-lady/03-lifestyle.png",
       "/images/products/home-decor/home-decor-umbrella-lady/04-macro.png",
-      "/images/products/home-decor/home-decor-umbrella-lady/05-dimensions.png",
+      "/images/products/home-decor/home-decor-umbrella-lady/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-umbrella-lady/06-inuse.png",
       "/images/products/home-decor/home-decor-umbrella-lady/07-box.png",
       "/images/products/home-decor/home-decor-umbrella-lady/08-inhand.png"
@@ -6618,7 +6618,7 @@
       "/images/products/organizers/organizers-office-name-sign/02-studio.png",
       "/images/products/organizers/organizers-office-name-sign/03-lifestyle.png",
       "/images/products/organizers/organizers-office-name-sign/04-macro.png",
-      "/images/products/organizers/organizers-office-name-sign/05-dimensions.png",
+      "/images/products/organizers/organizers-office-name-sign/05-dimensions.jpg",
       "/images/products/organizers/organizers-office-name-sign/06-inuse.png",
       "/images/products/organizers/organizers-office-name-sign/07-box.png",
       "/images/products/organizers/organizers-office-name-sign/08-inhand.png"
@@ -6704,7 +6704,7 @@
       "/images/products/home-decor/home-decor-bilingual-name/02-studio.png",
       "/images/products/home-decor/home-decor-bilingual-name/03-lifestyle.png",
       "/images/products/home-decor/home-decor-bilingual-name/04-macro.png",
-      "/images/products/home-decor/home-decor-bilingual-name/05-dimensions.png",
+      "/images/products/home-decor/home-decor-bilingual-name/05-dimensions.jpg",
       "/images/products/home-decor/home-decor-bilingual-name/06-inuse.png",
       "/images/products/home-decor/home-decor-bilingual-name/07-box.png",
       "/images/products/home-decor/home-decor-bilingual-name/08-inhand.png"
@@ -6787,14 +6787,14 @@
     "price": 499,
     "originalPrice": 1500,
     "images": [
-      "/images/products/home-decor/home-decor-dual-name-plank/01-hero.png",
-      "/images/products/home-decor/home-decor-dual-name-plank/02-studio.png",
-      "/images/products/home-decor/home-decor-dual-name-plank/03-lifestyle.png",
-      "/images/products/home-decor/home-decor-dual-name-plank/04-macro.png",
-      "/images/products/home-decor/home-decor-dual-name-plank/05-dimensions.png",
-      "/images/products/home-decor/home-decor-dual-name-plank/06-inuse.png",
-      "/images/products/home-decor/home-decor-dual-name-plank/07-box.png",
-      "/images/products/home-decor/home-decor-dual-name-plank/08-inhand.png"
+      "/images/products/home-decor/home-decor-dual-name-plank/01-hero.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank/02-studio.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank/03-lifestyle.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank/04-macro.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank/05-dimensions.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank/06-inuse.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank/07-box.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank/08-inhand.jpg"
     ],
     "category": "home-decor",
     "rating": 5,
@@ -6876,14 +6876,14 @@
     "price": 1899,
     "originalPrice": 2599,
     "images": [
-      "/images/products/home-decor/home-decor-dual-name-photo-frame/01-hero.png",
-      "/images/products/home-decor/home-decor-dual-name-photo-frame/02-studio.png",
-      "/images/products/home-decor/home-decor-dual-name-photo-frame/03-lifestyle.png",
-      "/images/products/home-decor/home-decor-dual-name-photo-frame/04-macro.png",
-      "/images/products/home-decor/home-decor-dual-name-photo-frame/05-dimensions.png",
-      "/images/products/home-decor/home-decor-dual-name-photo-frame/06-inuse.png",
-      "/images/products/home-decor/home-decor-dual-name-photo-frame/07-box.png",
-      "/images/products/home-decor/home-decor-dual-name-photo-frame/08-inhand.png"
+      "/images/products/home-decor/home-decor-dual-name-photo-frame/01-hero.jpg",
+      "/images/products/home-decor/home-decor-dual-name-photo-frame/02-studio.jpg",
+      "/images/products/home-decor/home-decor-dual-name-photo-frame/03-lifestyle.jpg",
+      "/images/products/home-decor/home-decor-dual-name-photo-frame/04-macro.jpg",
+      "/images/products/home-decor/home-decor-dual-name-photo-frame/05-dimensions.jpg",
+      "/images/products/home-decor/home-decor-dual-name-photo-frame/06-inuse.jpg",
+      "/images/products/home-decor/home-decor-dual-name-photo-frame/07-box.jpg",
+      "/images/products/home-decor/home-decor-dual-name-photo-frame/08-inhand.jpg"
     ],
     "category": "home-decor",
     "rating": 5,
@@ -6959,14 +6959,14 @@
     "price": 798,
     "originalPrice": 1500,
     "images": [
-      "/images/products/home-decor/home-decor-dual-name-plank-light/01-hero.png",
-      "/images/products/home-decor/home-decor-dual-name-plank-light/02-studio.png",
-      "/images/products/home-decor/home-decor-dual-name-plank-light/03-lifestyle.png",
-      "/images/products/home-decor/home-decor-dual-name-plank-light/04-macro.png",
-      "/images/products/home-decor/home-decor-dual-name-plank-light/05-dimensions.png",
-      "/images/products/home-decor/home-decor-dual-name-plank-light/06-inuse.png",
-      "/images/products/home-decor/home-decor-dual-name-plank-light/07-box.png",
-      "/images/products/home-decor/home-decor-dual-name-plank-light/08-inhand.png"
+      "/images/products/home-decor/home-decor-dual-name-plank-light/01-hero.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank-light/02-studio.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank-light/03-lifestyle.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank-light/04-macro.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank-light/05-dimensions.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank-light/06-inuse.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank-light/07-box.jpg",
+      "/images/products/home-decor/home-decor-dual-name-plank-light/08-inhand.jpg"
     ],
     "category": "home-decor",
     "rating": 5,
@@ -7040,14 +7040,14 @@
     "price": 649,
     "originalPrice": 1500,
     "images": [
-      "/images/products/home-decor/home-decor-soulmate-combo/01-hero.png",
-      "/images/products/home-decor/home-decor-soulmate-combo/02-studio.png",
-      "/images/products/home-decor/home-decor-soulmate-combo/03-lifestyle.png",
-      "/images/products/home-decor/home-decor-soulmate-combo/04-macro.png",
-      "/images/products/home-decor/home-decor-soulmate-combo/05-dimensions.png",
-      "/images/products/home-decor/home-decor-soulmate-combo/06-inuse.png",
-      "/images/products/home-decor/home-decor-soulmate-combo/07-box.png",
-      "/images/products/home-decor/home-decor-soulmate-combo/08-inhand.png"
+      "/images/products/home-decor/home-decor-soulmate-combo/01-hero.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo/02-studio.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo/03-lifestyle.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo/04-macro.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo/05-dimensions.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo/06-inuse.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo/07-box.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo/08-inhand.jpg"
     ],
     "category": "home-decor",
     "rating": 5,
@@ -7125,14 +7125,14 @@
     "price": 899,
     "originalPrice": 2000,
     "images": [
-      "/images/products/home-decor/home-decor-soulmate-combo-light/01-hero.png",
-      "/images/products/home-decor/home-decor-soulmate-combo-light/02-studio.png",
-      "/images/products/home-decor/home-decor-soulmate-combo-light/03-lifestyle.png",
-      "/images/products/home-decor/home-decor-soulmate-combo-light/04-macro.png",
-      "/images/products/home-decor/home-decor-soulmate-combo-light/05-dimensions.png",
-      "/images/products/home-decor/home-decor-soulmate-combo-light/06-inuse.png",
-      "/images/products/home-decor/home-decor-soulmate-combo-light/07-box.png",
-      "/images/products/home-decor/home-decor-soulmate-combo-light/08-inhand.png"
+      "/images/products/home-decor/home-decor-soulmate-combo-light/01-hero.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo-light/02-studio.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo-light/03-lifestyle.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo-light/04-macro.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo-light/05-dimensions.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo-light/06-inuse.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo-light/07-box.jpg",
+      "/images/products/home-decor/home-decor-soulmate-combo-light/08-inhand.jpg"
     ],
     "category": "home-decor",
     "rating": 5,
@@ -7210,14 +7210,14 @@
     "price": 1399,
     "originalPrice": 2499,
     "images": [
-      "/images/products/home-decor/home-decor-premium-dual-name-plank/01-hero.png",
-      "/images/products/home-decor/home-decor-premium-dual-name-plank/02-studio.png",
-      "/images/products/home-decor/home-decor-premium-dual-name-plank/03-lifestyle.png",
-      "/images/products/home-decor/home-decor-premium-dual-name-plank/04-macro.png",
-      "/images/products/home-decor/home-decor-premium-dual-name-plank/05-dimensions.png",
-      "/images/products/home-decor/home-decor-premium-dual-name-plank/06-inuse.png",
-      "/images/products/home-decor/home-decor-premium-dual-name-plank/07-box.png",
-      "/images/products/home-decor/home-decor-premium-dual-name-plank/08-inhand.png"
+      "/images/products/home-decor/home-decor-premium-dual-name-plank/01-hero.jpg",
+      "/images/products/home-decor/home-decor-premium-dual-name-plank/02-studio.jpg",
+      "/images/products/home-decor/home-decor-premium-dual-name-plank/03-lifestyle.jpg",
+      "/images/products/home-decor/home-decor-premium-dual-name-plank/04-macro.jpg",
+      "/images/products/home-decor/home-decor-premium-dual-name-plank/05-dimensions.jpg",
+      "/images/products/home-decor/home-decor-premium-dual-name-plank/06-inuse.jpg",
+      "/images/products/home-decor/home-decor-premium-dual-name-plank/07-box.jpg",
+      "/images/products/home-decor/home-decor-premium-dual-name-plank/08-inhand.jpg"
     ],
     "category": "home-decor",
     "rating": 5,
@@ -7295,14 +7295,14 @@
     "price": 850,
     "originalPrice": 2500,
     "images": [
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/01-hero.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/02-studio.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/03-lifestyle.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/05-dimensions.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/06-inuse.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/07-box.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/08-inhand.png"
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/01-hero.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/02-studio.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/03-lifestyle.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/04-macro.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/05-dimensions.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/06-inuse.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/07-box.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva/08-inhand.jpg"
     ],
     "category": "pooja-decor",
     "rating": 5,
@@ -7363,14 +7363,14 @@
     "price": 850,
     "originalPrice": 2500,
     "images": [
-      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/01-hero.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/02-studio.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/03-lifestyle.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/05-dimensions.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/06-inuse.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/07-box.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/08-inhand.png"
+      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/01-hero.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/02-studio.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/03-lifestyle.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/04-macro.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/05-dimensions.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/06-inuse.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/07-box.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-baby-shiva/08-inhand.jpg"
     ],
     "category": "pooja-decor",
     "rating": 5,
@@ -7431,14 +7431,14 @@
     "price": 1150,
     "originalPrice": 4500,
     "images": [
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/01-hero.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/02-studio.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/03-lifestyle.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/05-dimensions.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/06-inuse.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/07-box.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/08-inhand.png"
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/01-hero.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/02-studio.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/03-lifestyle.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/04-macro.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/05-dimensions.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/06-inuse.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/07-box.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-shiva-nandi/08-inhand.jpg"
     ],
     "category": "pooja-decor",
     "rating": 5,
@@ -7500,14 +7500,14 @@
     "price": 850,
     "originalPrice": 2900,
     "images": [
-      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/01-hero.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/02-studio.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/03-lifestyle.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/05-dimensions.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/06-inuse.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/07-box.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/08-inhand.png"
+      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/01-hero.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/02-studio.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/03-lifestyle.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/04-macro.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/05-dimensions.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/06-inuse.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/07-box.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-ganesha/08-inhand.jpg"
     ],
     "category": "pooja-decor",
     "rating": 5,
@@ -7568,14 +7568,14 @@
     "price": 850,
     "originalPrice": 3000,
     "images": [
-      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/01-hero.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/02-studio.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/03-lifestyle.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/05-dimensions.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/06-inuse.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/07-box.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/08-inhand.png"
+      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/01-hero.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/02-studio.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/03-lifestyle.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/04-macro.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/05-dimensions.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/06-inuse.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/07-box.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-bal-ganesha/08-inhand.jpg"
     ],
     "category": "pooja-decor",
     "rating": 5,
@@ -7636,14 +7636,14 @@
     "price": 850,
     "originalPrice": 3000,
     "images": [
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/01-hero.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/02-studio.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/03-lifestyle.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/05-dimensions.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/06-inuse.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/07-box.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/08-inhand.png"
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/01-hero.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/02-studio.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/03-lifestyle.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/04-macro.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/05-dimensions.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/06-inuse.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/07-box.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-flute/08-inhand.jpg"
     ],
     "category": "pooja-decor",
     "rating": 5,
@@ -7704,14 +7704,14 @@
     "price": 850,
     "originalPrice": 2400,
     "images": [
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/01-hero.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/02-studio.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/03-lifestyle.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/05-dimensions.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/06-inuse.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/07-box.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/08-inhand.png"
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/01-hero.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/02-studio.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/03-lifestyle.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/04-macro.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/05-dimensions.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/06-inuse.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/07-box.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-krishna-bust/08-inhand.jpg"
     ],
     "category": "pooja-decor",
     "rating": 5,
@@ -7772,14 +7772,14 @@
     "price": 850,
     "originalPrice": 3000,
     "images": [
-      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/01-hero.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/02-studio.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/03-lifestyle.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/05-dimensions.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/06-inuse.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/07-box.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/08-inhand.png"
+      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/01-hero.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/02-studio.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/03-lifestyle.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/04-macro.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/05-dimensions.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/06-inuse.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/07-box.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-hanuman/08-inhand.jpg"
     ],
     "category": "pooja-decor",
     "rating": 5,
@@ -7840,14 +7840,14 @@
     "price": 1150,
     "originalPrice": 4000,
     "images": [
-      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/01-hero.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/02-studio.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/03-lifestyle.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/04-macro.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/05-dimensions.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/06-inuse.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/07-box.png",
-      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/08-inhand.png"
+      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/01-hero.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/02-studio.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/03-lifestyle.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/04-macro.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/05-dimensions.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/06-inuse.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/07-box.jpg",
+      "/images/products/pooja-decor/pooja-decor-dashboard-laxmi-ganesh/08-inhand.jpg"
     ],
     "category": "pooja-decor",
     "rating": 5,
