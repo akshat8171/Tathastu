@@ -11,6 +11,104 @@ import type { BlogPost } from './blog-data'
 
 export const trendingPosts: BlogPost[] = [
   {
+    slug: 'personalised-wedding-return-gifts-3d-printed-india',
+    title: 'Wedding Gifts India: Couple Name Signs, Miniatures and Return Keychains',
+    description:
+      'Wedding gifts printed to order in Agra — couple miniature ₹899, initials sign ₹1,099, dual name plank ₹499, name keychain ₹199. PLA, dispatched in 2–4 days, shipped across India by Tathastu Keepsakes.',
+    keywords:
+      'wedding gifts India, personalised wedding gifts, couple name sign, wedding return gifts, 3D printed couple miniature, dual name plank wedding, name keychain wedding favour',
+    category: 'products',
+    content: `<article class="prose prose-lg max-w-none">
+  <p style="font-size:1.2rem;color:#334155;">A wedding gift from Tathastu Keepsakes is a PLA piece printed in Agra with the couple's names on it. The <a href="/products/home-decor-couple-miniature">couple miniature</a> is <strong>₹899</strong>. The <a href="/products/home-decor-couple-initials">initials heart sign</a> is <strong>₹1,099</strong>. A <a href="/products/home-decor-dual-name-plank">dual name plank</a> is <strong>₹499</strong>. A <a href="/products/keyrings-name">name keychain</a> for guests is <strong>₹199</strong>. Ready designs dispatch in 2–4 days.</p>
+
+  <div style="background:#fffbeb;border-left:4px solid #f59e0b;padding:1rem 1.25rem;border-radius:0 0.5rem 0.5rem 0;margin:1.5rem 0;">
+    <p style="margin:0;"><strong>December weddings:</strong> Place the order at least 10 days before the function. Printing and dispatch take 2–4 days, and the courier adds time on top of that. These pieces are PLA. PLA softens around 55–60°C, so keep them off a sunny windowsill and out of a parked car.</p>
+  </div>
+
+  <h2>What to order for the couple</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1.5rem 0;">
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;padding:1.25rem;border-radius:0.5rem;">
+      <h3 style="margin:0 0 0.5rem;font-size:1.05rem;">Couple miniature</h3>
+      <p style="margin:0;color:#475569;font-size:0.95rem;">About 8 × 6 × 14 cm, painted PLA, names on the base (up to 24 characters). The <a href="/products/home-decor-couple-miniature">Personalized Couple Miniature</a> is ₹899. Send photos and outfits on WhatsApp after checkout. The listing photo is a sample couple, not the buyer's faces.</p>
+    </div>
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;padding:1.25rem;border-radius:0.5rem;">
+      <h3 style="margin:0 0 0.5rem;font-size:1.05rem;">Initials and the date</h3>
+      <p style="margin:0;color:#475569;font-size:0.95rem;">Two initials, two names, and the wedding date. The <a href="/products/home-decor-couple-initials">Couple Initials Heart Sign</a> is ₹1,099.</p>
+    </div>
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;padding:1.25rem;border-radius:0.5rem;">
+      <h3 style="margin:0 0 0.5rem;font-size:1.05rem;">Two names on a shelf</h3>
+      <p style="margin:0;color:#475569;font-size:0.95rem;">The <a href="/products/home-decor-couple-name">Couple Name Sign</a> is ₹699. The <a href="/products/home-decor-dual-name-plank">Dual Name Plank</a> is ₹499, up to 10 letters per name. Sizes and lights are in the <a href="/blog/dual-name-plank-couple-gift-india">dual name plank guide</a>.</p>
+    </div>
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;padding:1.25rem;border-radius:0.5rem;">
+      <h3 style="margin:0 0 0.5rem;font-size:1.05rem;">Photo they can hold</h3>
+      <p style="margin:0;color:#475569;font-size:0.95rem;">The <a href="/products/home-decor-sliding-photo-book">Sliding Photo Book</a> is ₹549 and fits Instax Mini prints. The <a href="/products/home-decor-dual-name-photo-frame">Dual Name Photo Frame</a> is ₹1,899. Send the photo on WhatsApp after the order.</p>
+    </div>
+  </div>
+
+  <h2>Price guide</h2>
+  <table>
+    <thead>
+      <tr><th>Piece</th><th>Price</th><th>Use it for</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Custom Name Keychain</td><td>₹199</td><td>One guest favour, or a small set</td></tr>
+      <tr><td>Dual Name Plank</td><td>₹499</td><td>Shelf gift for the couple</td></tr>
+      <tr><td>Sliding Photo Book</td><td>₹549</td><td>Instax photos from the wedding</td></tr>
+      <tr><td>Soulmate Combo</td><td>₹649</td><td>Name plank, rose, and heart charm</td></tr>
+      <tr><td>Couple Name Sign</td><td>₹699</td><td>Two names and a heart</td></tr>
+      <tr><td>Dual Name Plank with Light</td><td>₹798</td><td>Warm shelf light</td></tr>
+      <tr><td>Couple Miniature</td><td>₹899</td><td>Close family, from their photos</td></tr>
+      <tr><td>Soulmate Combo with Light</td><td>₹899</td><td>Lighted plank plus rose and charm</td></tr>
+      <tr><td>Couple Initials Heart Sign</td><td>₹1,099</td><td>Initials, names, and the date</td></tr>
+      <tr><td>Premium Dual Name Plank</td><td>₹1,399</td><td>Clear case, warm LED, USB-C cell</td></tr>
+      <tr><td>Dual Name Photo Frame</td><td>₹1,899</td><td>Two photos and both names</td></tr>
+    </tbody>
+  </table>
+  <p>Shipping is free when the order is above ₹1,500. Below that, delivery is ₹99. A couple initials sign (₹1,099) plus a dual name plank (₹499) is ₹1,598, so that pair ships free. One name keychain does not.</p>
+  <p>Guest-list quantities are not priced on this page. The single keychain is ₹199. For a batch, send the count on <a href="/bulk-order">the bulk order form</a> and wait for a confirmed per-piece price before paying.</p>
+
+  <h2>How a December order moves</h2>
+  <ol>
+    <li>Open the product, pick the colour, and type the names at checkout.</li>
+    <li>For the miniature or the photo frame, send the pictures on WhatsApp after payment. A clear, well-lit photo is enough.</li>
+    <li>We print in Agra and dispatch in 2–4 days. For a function this December, order at least 10 days ahead.</li>
+  </ol>
+  <p>Anniversary gifts that are not for the wedding week are in the <a href="/blog/3d-printed-couple-gifts-anniversaries">couple gifts guide</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div itemscope itemtype="https://schema.org/FAQPage">
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">What wedding gifts can I order in December?</h3>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Ready pieces are the couple miniature at ₹899, the initials heart sign at ₹1,099, the dual name plank at ₹499, the couple name sign at ₹699, the sliding photo book at ₹549, and the name keychain at ₹199. All are PLA, printed in Agra, and dispatched in 2–4 days.</p>
+      </div>
+    </div>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">How early should I order for a December wedding?</h3>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Order at least 10 days before the function. Dispatch is 2–4 days from Agra, and the courier needs the rest of that window. A large guest-list order needs a confirmed batch quote before that clock starts.</p>
+      </div>
+    </div>
+    <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <h3 itemprop="name">Does one name keychain ship free?</h3>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">No. The name keychain is ₹199, and free shipping starts above ₹1,500. Orders at ₹1,500 or below pay ₹99 delivery. A couple initials sign plus a dual name plank is ₹1,598 and ships free.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#e6f4f1;border:2px solid #8ecec5;padding:2rem;border-radius:0.75rem;margin:2.5rem 0;text-align:center;">
+    <p style="font-size:1.25rem;font-weight:700;margin-bottom:0.5rem;color:#073f34;">Names on the gift, printed in Agra</p>
+    <p style="margin-bottom:1.5rem;color:#334155;">From ₹199. Order at least 10 days before a December wedding.</p>
+    <a href="/products/home-decor-couple-miniature" style="display:inline-block;padding:0.875rem 1.75rem;background:#0E7A66;color:#fff;border-radius:0.5rem;text-decoration:none;font-weight:700;margin:0.25rem;">Shop the Couple Miniature</a>
+    <a href="https://wa.me/919154892790" style="display:inline-block;padding:0.875rem 1.75rem;background:#16a34a;color:#fff;border-radius:0.5rem;text-decoration:none;font-weight:700;margin:0.25rem;">WhatsApp +91 91548 92790</a>
+  </div>
+</article>`,
+    date: '2026-11-30',
+    readTime: '6 min read',
+    coverImage: '/images/blog/wedding-gifts.svg',
+  },
+  {
     slug: 'car-dashboard-god-idols-india',
     title: 'Car Dashboard God Idols in India: Shiva, Ganesha, Krishna, Hanuman & Laxmi (PLA)',
     description:
@@ -512,7 +610,7 @@ export const trendingPosts: BlogPost[] = [
       <tr><td>Dual Name Photo Frame</td><td>₹1,899</td></tr>
     </tbody>
   </table>
-  <p>Each selling price is ₹100 under the rate these styles usually list at. The <a href="/products/home-decor-premium-dual-name-plank">Premium Dual Name Plank</a> sits in a clear case, with one name reading from the left and the other from the right. If you want a single name instead, the <a href="/products/home-decor-couple-name">couple name sign</a> and the <a href="/blog/custom-3d-printed-keychains-nameplates">nameplate guide</a> cover the other shapes.</p>
+  <p>Each selling price is ₹100 under the rate these styles usually list at. The <a href="/products/home-decor-premium-dual-name-plank">Premium Dual Name Plank</a> sits in a clear case, with one name reading from the left and the other from the right. For a December wedding, the same planks are listed with the miniature and the name keychain in the <a href="/blog/personalised-wedding-return-gifts-3d-printed-india">wedding gift guide</a>. If you want a single name instead, the <a href="/products/home-decor-couple-name">couple name sign</a> and the <a href="/blog/custom-3d-printed-keychains-nameplates">nameplate guide</a> cover the other shapes.</p>
 
   <h2>How the names get on the plank</h2>
   <ol>

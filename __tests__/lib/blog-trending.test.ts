@@ -2,6 +2,7 @@ import { getBlogPost, blogPosts } from '@/lib/blog-data'
 import products from '@/lib/products.json'
 
 const TRENDING_SLUGS = [
+  'personalised-wedding-return-gifts-3d-printed-india',
   'car-dashboard-god-idols-india',
   'customised-car-dashboard-3d-printed-india',
   '3d-printed-moon-lamp-india',
@@ -20,8 +21,10 @@ function product(id: string): CatalogProduct {
 }
 
 describe('trending blog posts', () => {
-  it('lists the five new posts first', () => {
-    expect(blogPosts.slice(0, 5).map((post) => post.slug)).toEqual([...TRENDING_SLUGS])
+  it('lists the wedding guide and the product posts first', () => {
+    expect(blogPosts.slice(0, TRENDING_SLUGS.length).map((post) => post.slug)).toEqual([
+      ...TRENDING_SLUGS,
+    ])
   })
 
   it.each(TRENDING_SLUGS)('%s answers in the opening line and includes FAQ markup', (slug) => {
@@ -66,5 +69,19 @@ describe('trending blog posts', () => {
     expect(product('pooja-decor-dashboard-shiva').price).toBe(850)
     expect(product('pooja-decor-dashboard-laxmi-ganesh').price).toBe(1150)
     expect(product('pooja-decor-dashboard-shiva-nandi').price).toBe(1150)
+
+    const wedding = getBlogPost('personalised-wedding-return-gifts-3d-printed-india')
+    expect(wedding?.date).toBe('2026-11-30')
+    expect(wedding?.content).toContain(`/products/${product('home-decor-couple-miniature').id}`)
+    expect(wedding?.content).toContain('₹899')
+    expect(product('home-decor-couple-miniature').price).toBe(899)
+    expect(wedding?.content).toContain('₹1,099')
+    expect(product('home-decor-couple-initials').price).toBe(1099)
+    expect(wedding?.content).toContain('₹499')
+    expect(product('home-decor-dual-name-plank').price).toBe(499)
+    expect(wedding?.content).toContain('₹199')
+    expect(product('keyrings-name').price).toBe(199)
+    expect(wedding?.content).not.toContain('cake topper')
+    expect(wedding?.content).not.toContain('₹49 –')
   })
 })
